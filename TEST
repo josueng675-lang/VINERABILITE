@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Page de test vulnérabilité</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #fff3f3; margin: 40px; }
+    header { background-color: #800000; color: white; padding: 20px; text-align: center; }
+    section { background-color: white; padding: 20px; border-radius: 8px; }
+    footer { text-align: center; margin-top: 20px; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Simulation de vulnérabilité</h1>
+    <p>Exemple académique d’injection SQL (inoffensif)</p>
+  </header>
+
+  <section>
+    <h2>Formulaire de recherche</h2>
+    <p>Essayez de saisir une requête comme <code>' OR '1'='1</code> pour voir comment un scanner de sécurité réagit.</p>
+    <form>
+      <label>Recherche utilisateur :</label><br>
+      <input type="text" name="query" placeholder="Entrez votre texte"><br><br>
+      <input type="submit" value="Rechercher">
+    </form>
+    <p><em>⚠️ Ce formulaire est fictif et ne traite aucune donnée réelle.</em></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Josué — Projet académique de cybersécurité</p>
+  </footer>
+</body>
+</html>
